@@ -1,2 +1,3 @@
 # OpticNext
-A new NextGen Shader for Euro Truck Simulator2
+You can contribute on this repo.
+You can use AI in your PRs.
