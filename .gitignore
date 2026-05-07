@@ -6,3 +6,6 @@ OpticNext_Archived/
 *.obj
 *.exe
 build/
+Release/
+*.zip
+*.7z
